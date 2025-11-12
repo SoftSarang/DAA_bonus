@@ -49,7 +49,6 @@ public class MSTEdgeRemoval {
                     "Edge not found in MST", null, 0);
         }
 
-        StdOut.println("\n[Removing Edge] " + formatEdge(edgeToRemove));
 
         Queue<Edge> mstWithoutEdge = new Queue<>();
         for (Edge e : mstEdges) {
@@ -171,16 +170,6 @@ public class MSTEdgeRemoval {
             }
         }
         return false;
-    }
-
-    private String formatEdge(Edge e) {
-        int v = e.either();
-        int w = e.other(v);
-        if (nodeNames != null) {
-            return String.format("%s-%s (weight: %.2f)",
-                    nodeNames.get(v), nodeNames.get(w), e.weight());
-        }
-        return String.format("%d-%d (weight: %.2f)", v, w, e.weight());
     }
 
     private void printComponentNames(Set<Integer> component) {
