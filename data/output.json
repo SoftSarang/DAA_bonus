@@ -1,0 +1,127 @@
+{
+  "vertices": 10,
+  "edges": 14,
+  "newMSTEdges": [
+    {
+      "weight": 1.2,
+      "from": "V6",
+      "to": "V7"
+    },
+    {
+      "weight": 1.5,
+      "from": "V1",
+      "to": "V2"
+    },
+    {
+      "weight": 1.6,
+      "from": "V8",
+      "to": "V9"
+    },
+    {
+      "weight": 1.8,
+      "from": "V4",
+      "to": "V5"
+    },
+    {
+      "weight": 2.2,
+      "from": "V1",
+      "to": "V6"
+    },
+    {
+      "weight": 2.4,
+      "from": "V9",
+      "to": "V10"
+    },
+    {
+      "weight": 2.5,
+      "from": "V3",
+      "to": "V4"
+    },
+    {
+      "weight": 2.8,
+      "from": "V7",
+      "to": "V8"
+    },
+    {
+      "weight": 3.5,
+      "from": "V5",
+      "to": "V10"
+    }
+  ],
+  "removedEdge": {
+    "weight": 2,
+    "from": "V2",
+    "to": "V3"
+  },
+  "newMSTWeight": 19.5,
+  "originalMSTWeight": 18,
+  "componentA": [
+    "V1",
+    "V2",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10"
+  ],
+  "componentB": [
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "originalMSTEdges": [
+    {
+      "weight": 1.2,
+      "from": "V6",
+      "to": "V7"
+    },
+    {
+      "weight": 1.5,
+      "from": "V1",
+      "to": "V2"
+    },
+    {
+      "weight": 1.6,
+      "from": "V8",
+      "to": "V9"
+    },
+    {
+      "weight": 1.8,
+      "from": "V4",
+      "to": "V5"
+    },
+    {
+      "weight": 2,
+      "from": "V2",
+      "to": "V3"
+    },
+    {
+      "weight": 2.2,
+      "from": "V1",
+      "to": "V6"
+    },
+    {
+      "weight": 2.4,
+      "from": "V9",
+      "to": "V10"
+    },
+    {
+      "weight": 2.5,
+      "from": "V3",
+      "to": "V4"
+    },
+    {
+      "weight": 2.8,
+      "from": "V7",
+      "to": "V8"
+    }
+  ],
+  "success": true,
+  "weightChange": 1.5,
+  "replacementEdge": {
+    "weight": 3.5,
+    "from": "V5",
+    "to": "V10"
+  },
+  "graphId": 3
+}

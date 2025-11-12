@@ -1,0 +1,78 @@
+{
+    "graphs": [
+        {
+            "id": 1,
+            "description": "Small graph - 6 vertices",
+            "nodes": ["V1", "V2", "V3", "V4", "V5", "V6"],
+            "edges": [
+                {"from": "V1", "to": "V2", "weight": 2.0},
+                {"from": "V2", "to": "V3", "weight": 3.0},
+                {"from": "V1", "to": "V4", "weight": 1.0},
+                {"from": "V4", "to": "V5", "weight": 2.5},
+                {"from": "V5", "to": "V6", "weight": 1.5},
+                {"from": "V3", "to": "V6", "weight": 4.0},
+                {"from": "V2", "to": "V5", "weight": 5.0},
+                {"from": "V1", "to": "V3", "weight": 6.0}
+            ]
+        },
+        {
+            "id": 2,
+            "description": "Medium graph - 8 vertices",
+            "nodes": ["V1", "V2", "V3", "V4", "V5", "V6", "V7", "V8"],
+            "edges": [
+                {"from": "V1", "to": "V2", "weight": 2.0},
+                {"from": "V2", "to": "V3", "weight": 3.0},
+                {"from": "V3", "to": "V4", "weight": 1.5},
+                {"from": "V1", "to": "V5", "weight": 2.5},
+                {"from": "V5", "to": "V6", "weight": 1.0},
+                {"from": "V6", "to": "V7", "weight": 2.8},
+                {"from": "V7", "to": "V8", "weight": 1.8},
+                {"from": "V4", "to": "V8", "weight": 4.0},
+                {"from": "V2", "to": "V6", "weight": 5.5},
+                {"from": "V3", "to": "V7", "weight": 6.0},
+                {"from": "V1", "to": "V4", "weight": 7.0}
+            ]
+        },
+        {
+            "id": 3,
+            "description": "Larger graph - 10 vertices",
+            "nodes": ["V1", "V2", "V3", "V4", "V5", "V6", "V7", "V8", "V9", "V10"],
+            "edges": [
+                {"from": "V1", "to": "V2", "weight": 1.5},
+                {"from": "V2", "to": "V3", "weight": 2.0},
+                {"from": "V3", "to": "V4", "weight": 2.5},
+                {"from": "V4", "to": "V5", "weight": 1.8},
+                {"from": "V1", "to": "V6", "weight": 2.2},
+                {"from": "V6", "to": "V7", "weight": 1.2},
+                {"from": "V7", "to": "V8", "weight": 2.8},
+                {"from": "V8", "to": "V9", "weight": 1.6},
+                {"from": "V9", "to": "V10", "weight": 2.4},
+                {"from": "V5", "to": "V10", "weight": 3.5},
+                {"from": "V2", "to": "V7", "weight": 5.0},
+                {"from": "V3", "to": "V8", "weight": 5.5},
+                {"from": "V4", "to": "V9", "weight": 6.0},
+                {"from": "V1", "to": "V5", "weight": 7.0}
+            ]
+        },
+        {
+            "id": 4,
+            "description": "Dense graph - 8 vertices",
+            "nodes": ["V1", "V2", "V3", "V4", "V5", "V6", "V7", "V8"],
+            "edges": [
+                {"from": "V1", "to": "V2", "weight": 1.0},
+                {"from": "V2", "to": "V3", "weight": 1.5},
+                {"from": "V3", "to": "V4", "weight": 2.0},
+                {"from": "V5", "to": "V6", "weight": 1.2},
+                {"from": "V6", "to": "V7", "weight": 1.8},
+                {"from": "V7", "to": "V8", "weight": 2.2},
+                {"from": "V4", "to": "V5", "weight": 3.0},
+                {"from": "V1", "to": "V5", "weight": 4.5},
+                {"from": "V2", "to": "V6", "weight": 5.0},
+                {"from": "V3", "to": "V7", "weight": 5.5},
+                {"from": "V4", "to": "V8", "weight": 6.0},
+                {"from": "V1", "to": "V4", "weight": 7.0},
+                {"from": "V5", "to": "V8", "weight": 7.5}
+            ]
+        }
+    ]
+}
