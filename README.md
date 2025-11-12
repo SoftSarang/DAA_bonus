@@ -4,6 +4,13 @@
 
 ## Usage
 
+### Clone
+
+```bash
+git clone https://github.com/SoftSarang/DAA_bonus.git
+cd DAA_bonus
+```
+
 You can run the program directly in your IDE (IntelliJ IDEA, Eclipse, etc.) by executing the BonusTaskRunner class. Alternatively, you can run the program from the command line using Maven:
 ### Compilation
 
